@@ -126,12 +126,12 @@ EduNova_Campaign_Analytics/
 │   ├── 04_warm_nonbuyer_email.png                # Warm non-buyer analysis (Email)
 │   └── 05_excel_summary_dashboard.png            # Excel dashboard screenshot
 │
-├── excel_analysis/
-│   ├── README_Excel.md                           # Excel-specific documentation
-│   └── screenshots/                              # Excel workbook screenshots
-│       ├── pivots.png
-│       ├── summary.png
-│       └── xval.png
+├── visuals/
+│   ├── 01_campaign_channel_revenue.png        # Campaign × Channel revenue
+│   ├── 02_segment_campaign_revenue.png        # Segment × Campaign revenue
+│   ├── 03_channel_revenue_share.png           # Channel revenue distribution (pie chart)
+│   ├── 04_warm_nonbuyer_email.png             # Warm non-buyer analysis
+│   ── 05_excel_summary_dashboard.png         # Excel executive summary
 │
 ├── README.md                                     # This file
 ├── requirements.txt                              # Python dependencies
