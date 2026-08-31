@@ -178,10 +178,3 @@ MIT License — see [LICENSE](LICENSE) file for details.
 ---
 
 **Last updated:** August 31, 2026
-```
-**هل تريد الآن:**
-1. **README_Excel.md** (الجزء 3)؟
-2. **أوامر Git** للرفع (الجزء 4)؟
-3. **مراجعة نهائية** لأي ملف؟
-
-**أخبرني لننتقل للخطوة التالية!** 🚀
