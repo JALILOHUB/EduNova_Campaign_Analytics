@@ -1,0 +1,601 @@
+customer_id,customer_segment,channel,campaign,impressions,clicks,site_time_seconds,converted,revenue_usd
+1,New,Web Banner,A,3944,0,159,0,0.0
+2,Returning,Instagram,B,2933,0,149,0,0.0
+3,New,Email,B,2547,0,132,0,0.0
+4,New,Email,B,1767,0,184,0,0.0
+5,Returning,Email,A,1978,0,182,0,0.0
+6,Returning,Web Banner,A,3573,4,136,0,0.0
+7,Returning,Email,B,1495,0,182,0,0.0
+8,Returning,Web Banner,B,837,0,184,0,0.0
+9,Returning,Instagram,A,3068,0,137,0,0.0
+10,Returning,Email,B,4974,0,142,0,0.0
+11,New,Email,A,2954,1,162,0,0.0
+12,Returning,Instagram,B,3190,0,209,0,0.0
+13,Returning,Instagram,A,1984,0,62,0,0.0
+14,New,Web Banner,A,2178,0,206,0,0.0
+15,Returning,Email,B,4127,0,212,1,177.75
+16,New,Web Banner,B,1806,0,182,0,0.0
+17,Returning,Web Banner,A,4913,0,138,0,0.0
+18,New,Email,B,2353,0,219,0,0.0
+19,Returning,Web Banner,B,4196,0,38,0,0.0
+20,Returning,Email,B,2207,0,186,0,0.0
+21,Returning,Instagram,A,4996,0,169,0,0.0
+22,Returning,Email,B,1647,2,150,1,145.31
+23,Returning,Instagram,A,3719,0,212,1,81.46
+24,Returning,Email,A,4561,0,174,1,123.34
+25,Returning,Email,B,4223,1,113,1,146.57
+26,Returning,Web Banner,A,3691,0,186,1,116.15
+27,Returning,Web Banner,A,598,0,188,0,0.0
+28,Returning,Email,B,1456,0,270,0,0.0
+29,New,Instagram,A,4996,0,234,1,138.05
+30,New,Instagram,A,1062,0,224,1,55.05
+31,Returning,Instagram,B,1315,0,148,0,0.0
+32,New,Email,A,4776,0,352,1,119.28
+33,Returning,Web Banner,B,1684,0,163,0,0.0
+34,New,Email,A,4514,0,258,0,0.0
+35,Returning,Email,A,3306,0,289,1,165.49
+36,New,Email,B,4631,2,257,0,0.0
+37,Returning,Instagram,B,3274,0,145,0,0.0
+38,Returning,Email,B,4354,0,224,1,130.62
+39,New,Email,A,504,4,256,0,0.0
+40,Returning,Web Banner,B,4965,0,95,0,0.0
+41,Returning,Email,A,1869,0,229,0,0.0
+42,New,Web Banner,A,3349,0,115,0,0.0
+43,New,Email,A,4570,0,214,0,0.0
+44,Returning,Instagram,A,3856,0,126,0,0.0
+45,New,Email,A,2979,0,240,1,95.19
+46,Returning,Email,B,3349,0,187,0,0.0
+47,New,Email,A,835,0,317,0,0.0
+48,Returning,Email,B,4246,0,208,0,0.0
+49,Returning,Instagram,A,4880,4,199,1,106.75
+50,New,Email,B,2125,0,188,0,0.0
+51,New,Email,A,3646,0,239,0,0.0
+52,Returning,Instagram,A,1622,4,204,1,88.7
+53,New,Email,A,4452,0,299,1,109.81
+54,Returning,Web Banner,B,4077,0,144,1,108.1
+55,Returning,Instagram,A,3116,0,232,1,133.75
+56,New,Web Banner,B,1453,0,231,1,114.14
+57,Returning,Email,A,2886,0,188,0,0.0
+58,Returning,Web Banner,B,3986,0,140,1,59.7
+59,Returning,Email,A,4022,0,258,0,0.0
+60,New,Email,B,2496,0,239,1,149.08
+61,New,Email,B,2352,0,94,1,167.28
+62,New,Email,A,1756,1,267,0,0.0
+63,New,Email,A,970,0,182,0,0.0
+64,New,Email,B,4685,0,308,0,0.0
+65,New,Email,B,3008,0,173,0,0.0
+66,Returning,Email,B,1515,0,130,1,197.94
+67,New,Web Banner,B,4500,3,72,1,142.62
+68,Returning,Email,A,1960,0,221,1,142.07
+69,Returning,Instagram,B,1216,0,126,0,0.0
+70,New,Web Banner,B,2074,0,120,0,0.0
+71,Returning,Instagram,B,2348,0,167,0,0.0
+72,Returning,Instagram,A,2622,0,231,0,0.0
+73,New,Email,B,2517,2,132,0,0.0
+74,New,Instagram,B,2628,2,244,0,0.0
+75,Returning,Email,B,4800,1,177,1,93.06
+76,New,Instagram,A,1399,0,305,0,0.0
+77,New,Email,A,4400,3,180,1,109.6
+78,New,Instagram,A,2796,0,178,1,88.76
+79,Returning,Instagram,B,4932,3,123,0,0.0
+80,New,Web Banner,A,4623,0,145,0,0.0
+81,New,Instagram,A,2146,0,144,0,0.0
+82,Returning,Instagram,B,2575,0,107,0,0.0
+83,New,Email,A,4096,0,155,0,0.0
+84,Returning,Instagram,A,4507,0,183,0,0.0
+85,Returning,Email,A,2261,0,171,0,0.0
+86,New,Instagram,B,4017,0,170,1,41.66
+87,New,Email,A,505,3,117,1,143.54
+88,New,Web Banner,B,4789,0,117,0,0.0
+89,Returning,Instagram,A,1641,1,156,0,0.0
+90,Returning,Email,B,2417,0,234,0,0.0
+91,New,Instagram,A,509,0,234,0,0.0
+92,Returning,Instagram,B,1618,0,267,0,0.0
+93,Returning,Web Banner,B,3135,0,102,0,0.0
+94,New,Web Banner,B,1814,0,176,0,0.0
+95,New,Web Banner,A,1565,0,192,0,0.0
+96,New,Web Banner,A,2690,0,85,0,0.0
+97,Returning,Email,A,2651,0,194,0,0.0
+98,Returning,Email,B,2535,0,150,1,130.99
+99,Returning,Instagram,A,2743,0,223,0,0.0
+100,Returning,Web Banner,A,3728,0,182,1,93.9
+101,Returning,Instagram,B,3174,0,115,0,0.0
+102,Returning,Instagram,A,2849,0,99,0,0.0
+103,Returning,Web Banner,B,2139,0,197,0,0.0
+104,Returning,Web Banner,B,1103,1,139,0,0.0
+105,New,Email,A,1705,4,249,1,104.18
+106,Returning,Email,B,4002,0,167,0,0.0
+107,New,Email,B,2622,2,164,0,0.0
+108,Returning,Instagram,A,1454,0,105,0,0.0
+109,Returning,Email,B,4658,0,226,0,0.0
+110,New,Email,B,841,0,202,1,201.3
+111,New,Web Banner,A,2762,0,96,0,0.0
+112,Returning,Web Banner,B,2565,0,65,0,0.0
+113,New,Instagram,B,3793,0,245,0,0.0
+114,Returning,Email,A,2401,0,203,0,0.0
+115,Returning,Web Banner,A,2990,0,173,1,138.67
+116,Returning,Instagram,A,2643,0,82,1,161.5
+117,Returning,Instagram,B,1322,0,179,1,111.73
+118,Returning,Email,A,3952,0,162,0,0.0
+119,Returning,Instagram,B,3690,3,92,1,154.17
+120,New,Instagram,B,3401,0,101,1,93.65
+121,Returning,Email,B,3780,0,129,0,0.0
+122,New,Instagram,A,3041,0,194,0,0.0
+123,Returning,Instagram,A,2122,0,188,0,0.0
+124,New,Email,A,954,2,185,1,144.35
+125,Returning,Web Banner,A,4725,0,90,0,0.0
+126,New,Instagram,A,1636,0,172,0,0.0
+127,Returning,Instagram,B,2285,0,96,1,118.51
+128,New,Email,A,4960,1,179,0,0.0
+129,New,Instagram,B,2139,0,132,0,0.0
+130,Returning,Email,A,4049,0,129,0,0.0
+131,New,Email,A,4163,0,239,0,0.0
+132,Returning,Instagram,A,1209,0,267,0,0.0
+133,Returning,Web Banner,B,900,0,136,0,0.0
+134,New,Instagram,B,4732,0,162,0,0.0
+135,New,Email,A,1682,2,291,1,41.63
+136,New,Instagram,A,538,0,86,0,0.0
+137,New,Instagram,A,4611,0,258,0,0.0
+138,Returning,Web Banner,B,1313,0,110,1,76.41
+139,New,Web Banner,A,4861,0,211,1,101.42
+140,New,Email,B,2533,0,209,0,0.0
+141,New,Email,A,1463,0,223,1,64.99
+142,New,Web Banner,A,1963,0,115,0,0.0
+143,Returning,Instagram,B,1384,0,155,0,0.0
+144,Returning,Email,A,3053,0,212,0,0.0
+145,Returning,Email,A,502,0,273,0,0.0
+146,Returning,Email,B,2433,0,164,0,0.0
+147,Returning,Instagram,B,4765,0,132,1,119.07
+148,Returning,Instagram,A,4472,0,101,0,0.0
+149,New,Instagram,A,2662,0,143,1,101.3
+150,Returning,Email,B,1785,0,236,0,0.0
+151,Returning,Web Banner,B,2216,0,109,0,0.0
+152,Returning,Instagram,B,4008,0,117,1,114.99
+153,Returning,Email,B,794,0,196,0,0.0
+154,New,Email,A,1507,1,217,0,0.0
+155,New,Web Banner,B,1071,0,110,0,0.0
+156,New,Web Banner,B,1385,4,172,0,0.0
+157,New,Instagram,A,528,2,172,1,111.01
+158,New,Email,A,3856,3,206,1,71.97
+159,Returning,Email,A,3655,0,191,1,158.02
+160,Returning,Email,A,4616,4,187,0,0.0
+161,Returning,Web Banner,B,1433,0,46,0,0.0
+162,New,Email,B,2755,4,184,0,0.0
+163,Returning,Email,A,4944,1,202,0,0.0
+164,New,Email,B,3844,4,156,1,102.08
+165,Returning,Email,A,616,0,207,0,0.0
+166,Returning,Instagram,B,4066,0,248,0,0.0
+167,Returning,Email,A,2076,4,192,1,132.27
+168,New,Web Banner,B,3220,0,124,0,0.0
+169,Returning,Email,B,1417,0,178,0,0.0
+170,New,Web Banner,B,605,0,119,0,0.0
+171,New,Email,A,4411,0,232,1,103.59
+172,Returning,Web Banner,B,1014,0,189,0,0.0
+173,New,Email,B,4095,0,218,0,0.0
+174,New,Web Banner,B,2835,0,103,0,0.0
+175,Returning,Instagram,B,1254,0,136,1,121.14
+176,Returning,Email,A,658,0,215,0,0.0
+177,New,Web Banner,A,1773,0,171,0,0.0
+178,Returning,Instagram,B,4509,0,231,0,0.0
+179,Returning,Email,A,4091,0,266,0,0.0
+180,New,Instagram,B,2840,0,174,0,0.0
+181,Returning,Instagram,B,629,0,194,0,0.0
+182,New,Instagram,A,4523,2,71,1,100.51
+183,New,Email,A,3139,0,225,0,0.0
+184,Returning,Email,B,1075,0,219,0,0.0
+185,New,Email,A,2852,1,167,0,0.0
+186,Returning,Web Banner,B,1468,0,118,0,0.0
+187,Returning,Web Banner,A,4328,0,141,0,0.0
+188,New,Email,A,625,0,208,1,49.35
+189,Returning,Instagram,A,4423,0,85,0,0.0
+190,New,Email,B,1514,0,342,1,121.17
+191,Returning,Instagram,A,2974,3,160,0,0.0
+192,Returning,Instagram,A,3572,3,159,1,112.02
+193,New,Instagram,A,1074,0,213,1,77.37
+194,Returning,Email,B,3673,0,262,1,156.61
+195,New,Instagram,B,1867,1,166,1,151.27
+196,New,Instagram,A,1940,0,252,0,0.0
+197,New,Email,B,3389,0,301,0,0.0
+198,Returning,Instagram,A,3330,4,184,0,0.0
+199,New,Instagram,B,520,0,126,0,0.0
+200,New,Email,A,640,0,234,0,0.0
+201,New,Email,A,4110,0,227,0,0.0
+202,Returning,Instagram,B,2637,0,127,1,166.76
+203,New,Email,A,944,3,313,0,0.0
+204,New,Web Banner,B,2208,0,160,0,0.0
+205,Returning,Web Banner,A,509,0,137,0,0.0
+206,New,Email,B,1816,4,228,0,0.0
+207,New,Instagram,B,1962,0,206,0,0.0
+208,Returning,Email,A,1161,1,240,0,0.0
+209,New,Instagram,B,1269,0,154,0,0.0
+210,New,Instagram,B,4508,0,118,0,0.0
+211,Returning,Web Banner,B,4631,0,155,0,0.0
+212,New,Web Banner,A,2972,0,243,0,0.0
+213,Returning,Instagram,B,2235,0,168,0,0.0
+214,Returning,Instagram,A,3274,0,152,0,0.0
+215,New,Email,A,2368,2,269,0,0.0
+216,Returning,Web Banner,A,2602,0,69,0,0.0
+217,Returning,Email,B,4443,3,140,1,133.51
+218,Returning,Email,B,1512,0,226,1,122.41
+219,Returning,Web Banner,B,840,0,81,0,0.0
+220,New,Email,A,2189,0,189,0,0.0
+221,Returning,Instagram,A,3787,0,183,0,0.0
+222,Returning,Instagram,A,4861,0,175,1,96.98
+223,Returning,Email,B,1633,0,165,0,0.0
+224,Returning,Web Banner,B,3464,0,152,0,0.0
+225,New,Email,B,1345,0,254,1,78.93
+226,Returning,Email,A,3701,0,180,0,0.0
+227,Returning,Email,A,2450,0,179,1,131.12
+228,Returning,Web Banner,A,899,0,133,0,0.0
+229,New,Instagram,A,1319,0,168,0,0.0
+230,New,Instagram,B,2639,0,160,0,0.0
+231,Returning,Email,A,2793,2,269,0,0.0
+232,Returning,Instagram,A,2885,0,111,1,140.99
+233,New,Email,A,3057,0,229,0,0.0
+234,New,Email,B,1959,0,309,0,0.0
+235,Returning,Email,B,1071,1,203,1,121.08
+236,New,Email,B,1275,0,236,0,0.0
+237,Returning,Instagram,A,2648,3,202,0,0.0
+238,New,Email,A,647,0,224,0,0.0
+239,Returning,Email,B,4062,4,194,1,111.59
+240,New,Instagram,B,4194,0,204,0,0.0
+241,New,Web Banner,A,4132,0,106,0,0.0
+242,New,Email,A,869,0,297,0,0.0
+243,New,Email,A,3859,2,267,0,0.0
+244,Returning,Email,A,4197,0,208,0,0.0
+245,Returning,Email,A,2067,0,223,0,0.0
+246,New,Web Banner,B,3208,2,186,0,0.0
+247,Returning,Instagram,B,1868,0,153,0,0.0
+248,Returning,Email,B,782,0,173,0,0.0
+249,Returning,Instagram,A,1014,1,246,1,95.13
+250,New,Instagram,A,861,0,258,0,0.0
+251,Returning,Web Banner,B,2355,0,160,0,0.0
+252,Returning,Email,B,3047,0,136,0,0.0
+253,Returning,Web Banner,B,3989,0,150,0,0.0
+254,Returning,Instagram,B,1904,0,170,0,0.0
+255,Returning,Web Banner,B,2523,0,20,0,0.0
+256,New,Email,B,3792,0,144,1,83.16
+257,Returning,Email,B,1093,0,282,0,0.0
+258,Returning,Email,A,1163,0,264,0,0.0
+259,New,Web Banner,B,4778,0,25,0,0.0
+260,Returning,Email,A,2336,0,246,1,156.19
+261,New,Instagram,B,2625,0,219,0,0.0
+262,Returning,Instagram,B,4196,0,176,0,0.0
+263,Returning,Instagram,B,4486,0,162,0,0.0
+264,New,Instagram,A,2903,0,223,0,0.0
+265,New,Email,A,3884,3,206,0,0.0
+266,New,Email,B,1931,0,242,0,0.0
+267,New,Email,B,3753,0,202,1,107.79
+268,Returning,Web Banner,B,3143,0,88,0,0.0
+269,Returning,Instagram,A,1171,0,172,0,0.0
+270,Returning,Web Banner,A,3039,1,154,0,0.0
+271,Returning,Instagram,A,2852,2,200,0,0.0
+272,Returning,Web Banner,B,1394,1,98,0,0.0
+273,New,Web Banner,A,2133,0,156,0,0.0
+274,New,Instagram,A,597,0,206,1,113.1
+275,Returning,Instagram,A,1110,0,220,1,100.93
+276,New,Web Banner,B,1591,0,113,0,0.0
+277,Returning,Instagram,B,2613,0,146,1,73.1
+278,New,Instagram,B,2926,0,136,0,0.0
+279,New,Web Banner,A,3055,0,169,0,0.0
+280,Returning,Instagram,A,4025,0,214,0,0.0
+281,Returning,Email,A,4635,0,201,0,0.0
+282,Returning,Instagram,A,3513,0,215,0,0.0
+283,Returning,Web Banner,A,1074,0,175,0,0.0
+284,Returning,Email,B,2900,0,151,0,0.0
+285,New,Web Banner,B,4057,0,166,1,64.24
+286,Returning,Instagram,B,1654,2,114,1,56.34
+287,Returning,Instagram,B,1480,0,132,0,0.0
+288,Returning,Web Banner,A,2174,0,98,0,0.0
+289,Returning,Email,A,1435,0,300,0,0.0
+290,New,Instagram,B,1836,4,169,1,92.17
+291,New,Instagram,B,2757,1,212,0,0.0
+292,Returning,Web Banner,A,3097,0,180,0,0.0
+293,New,Email,B,923,0,205,0,0.0
+294,Returning,Web Banner,A,3446,0,213,0,0.0
+295,Returning,Web Banner,B,2031,2,87,0,0.0
+296,Returning,Instagram,B,3012,0,208,0,0.0
+297,New,Email,B,2769,0,137,0,0.0
+298,Returning,Email,B,4508,1,225,0,0.0
+299,Returning,Instagram,B,2085,0,134,0,0.0
+300,Returning,Instagram,B,2544,0,83,0,0.0
+301,Returning,Email,A,1026,4,186,1,140.23
+302,Returning,Web Banner,A,4727,0,204,0,0.0
+303,Returning,Email,B,2894,0,268,1,116.12
+304,Returning,Instagram,A,2436,0,138,0,0.0
+305,New,Instagram,A,641,0,87,0,0.0
+306,Returning,Email,B,1825,0,121,0,0.0
+307,New,Web Banner,B,2929,0,42,0,0.0
+308,New,Web Banner,A,4142,0,105,0,0.0
+309,Returning,Web Banner,A,3903,0,118,0,0.0
+310,Returning,Instagram,A,1487,0,111,0,0.0
+311,Returning,Email,A,1489,0,282,0,0.0
+312,Returning,Instagram,A,4308,0,220,0,0.0
+313,New,Email,A,2496,3,289,1,162.81
+314,New,Instagram,B,4085,0,197,0,0.0
+315,Returning,Web Banner,B,4863,0,158,0,0.0
+316,New,Instagram,A,1931,0,207,0,0.0
+317,Returning,Web Banner,B,874,0,83,0,0.0
+318,Returning,Web Banner,B,3634,0,88,0,0.0
+319,New,Web Banner,B,4500,0,52,0,0.0
+320,Returning,Instagram,B,1413,0,153,0,0.0
+321,Returning,Email,A,2329,3,229,0,0.0
+322,Returning,Instagram,B,1957,0,117,0,0.0
+323,Returning,Email,A,1678,0,216,0,0.0
+324,New,Web Banner,A,4509,0,132,0,0.0
+325,Returning,Email,B,2916,0,170,1,178.19
+326,New,Instagram,B,864,0,196,1,188.99
+327,Returning,Web Banner,A,840,0,68,0,0.0
+328,New,Email,B,1634,4,253,0,0.0
+329,Returning,Email,A,1737,4,127,0,0.0
+330,Returning,Instagram,A,4230,0,178,0,0.0
+331,New,Instagram,B,2793,0,154,0,0.0
+332,New,Web Banner,B,1382,0,177,1,90.91
+333,Returning,Web Banner,B,3988,0,50,0,0.0
+334,Returning,Instagram,A,4036,0,236,0,0.0
+335,Returning,Web Banner,B,3619,0,148,1,156.76
+336,Returning,Email,A,2990,0,163,0,0.0
+337,New,Web Banner,A,2867,4,134,1,94.37
+338,New,Email,B,4652,0,258,0,0.0
+339,Returning,Web Banner,B,3458,0,124,0,0.0
+340,New,Web Banner,A,4247,0,153,0,0.0
+341,Returning,Email,A,1598,0,253,0,0.0
+342,New,Email,B,4144,0,159,0,0.0
+343,New,Web Banner,B,1997,0,128,0,0.0
+344,New,Email,B,1550,3,238,1,128.35
+345,New,Instagram,A,3328,0,231,0,0.0
+346,Returning,Email,A,2089,3,210,0,0.0
+347,New,Instagram,B,2807,0,225,1,117.1
+348,New,Web Banner,B,4949,0,211,0,0.0
+349,Returning,Email,A,4297,0,235,1,114.53
+350,Returning,Email,B,3124,0,227,0,0.0
+351,New,Instagram,B,697,0,140,1,106.63
+352,New,Web Banner,A,4399,0,198,0,0.0
+353,Returning,Instagram,B,1022,0,203,1,157.08
+354,Returning,Instagram,B,1624,0,187,0,0.0
+355,Returning,Email,B,726,0,244,0,0.0
+356,New,Email,A,4924,0,244,0,0.0
+357,Returning,Instagram,B,2272,0,173,0,0.0
+358,New,Email,A,1961,0,278,0,0.0
+359,Returning,Email,A,2600,0,148,1,139.9
+360,Returning,Email,B,4993,0,256,0,0.0
+361,New,Instagram,A,1239,0,196,0,0.0
+362,New,Email,A,3012,0,230,0,0.0
+363,Returning,Web Banner,A,3962,0,180,0,0.0
+364,New,Email,A,4209,3,256,0,0.0
+365,Returning,Instagram,A,4820,0,196,0,0.0
+366,Returning,Email,A,3776,0,244,1,142.36
+367,Returning,Instagram,B,777,0,166,1,136.11
+368,New,Email,B,960,0,212,0,0.0
+369,Returning,Instagram,A,715,0,143,1,72.27
+370,Returning,Instagram,A,2795,0,200,0,0.0
+371,New,Web Banner,A,3000,0,178,0,0.0
+372,Returning,Web Banner,B,1616,0,122,0,0.0
+373,Returning,Web Banner,B,4063,0,70,1,40.73
+374,Returning,Email,A,856,0,236,1,134.44
+375,Returning,Instagram,A,4142,0,194,1,126.46
+376,New,Instagram,A,3025,0,173,1,131.5
+377,Returning,Email,A,4171,0,195,0,0.0
+378,Returning,Web Banner,B,3826,0,105,0,0.0
+379,Returning,Email,B,3337,0,247,0,0.0
+380,Returning,Email,A,1166,1,193,0,0.0
+381,Returning,Instagram,A,2951,0,150,0,0.0
+382,Returning,Web Banner,A,2503,0,203,0,0.0
+383,Returning,Email,A,2413,0,183,1,147.61
+384,Returning,Email,B,3371,0,219,0,0.0
+385,Returning,Instagram,B,2679,0,195,1,111.28
+386,Returning,Web Banner,B,3471,0,91,0,0.0
+387,Returning,Email,B,1890,1,143,0,0.0
+388,Returning,Web Banner,A,2980,0,180,0,0.0
+389,Returning,Email,A,1324,3,263,0,0.0
+390,Returning,Email,B,4807,0,163,0,0.0
+391,New,Email,A,3298,0,203,0,0.0
+392,New,Web Banner,B,3950,0,124,0,0.0
+393,Returning,Email,B,2491,0,223,0,0.0
+394,Returning,Email,A,4222,0,231,0,0.0
+395,Returning,Instagram,A,3464,0,154,0,0.0
+396,Returning,Web Banner,A,4354,0,147,0,0.0
+397,Returning,Instagram,A,2161,0,200,0,0.0
+398,New,Email,A,3908,0,258,0,0.0
+399,Returning,Instagram,A,1997,0,129,0,0.0
+400,New,Web Banner,B,3886,1,147,0,0.0
+401,Returning,Instagram,A,1976,3,200,0,0.0
+402,Returning,Web Banner,A,1981,2,53,0,0.0
+403,Returning,Instagram,B,4908,0,209,0,0.0
+404,Returning,Email,B,2878,2,193,0,0.0
+405,New,Email,B,3604,0,181,1,90.05
+406,New,Instagram,A,3106,0,226,0,0.0
+407,New,Web Banner,B,3261,0,161,0,0.0
+408,Returning,Email,B,1841,0,173,0,0.0
+409,Returning,Email,B,707,0,154,0,0.0
+410,Returning,Instagram,B,4814,3,161,0,0.0
+411,New,Web Banner,A,3349,0,245,0,0.0
+412,Returning,Email,A,4695,0,270,0,0.0
+413,New,Email,B,3494,2,306,0,0.0
+414,Returning,Email,B,783,0,146,0,0.0
+415,Returning,Email,A,675,0,244,1,176.77
+416,Returning,Instagram,A,2926,0,195,1,118.94
+417,Returning,Email,B,4251,0,131,0,0.0
+418,Returning,Web Banner,A,3284,0,181,0,0.0
+419,New,Email,B,4926,3,286,0,0.0
+420,Returning,Email,A,2866,2,196,0,0.0
+421,Returning,Email,B,989,0,196,0,0.0
+422,Returning,Email,A,1241,0,287,1,162.98
+423,Returning,Instagram,B,562,0,149,0,0.0
+424,New,Instagram,A,3778,0,168,0,0.0
+425,New,Instagram,B,2532,0,180,1,111.27
+426,New,Instagram,A,1302,0,154,0,0.0
+427,Returning,Email,B,2413,0,116,0,0.0
+428,Returning,Web Banner,A,4909,0,165,1,67.63
+429,Returning,Web Banner,A,3094,2,88,0,0.0
+430,New,Instagram,A,3442,0,177,0,0.0
+431,Returning,Email,A,2147,0,116,0,0.0
+432,New,Email,B,4884,1,215,0,0.0
+433,New,Email,B,3567,2,288,0,0.0
+434,Returning,Email,B,4482,0,167,0,0.0
+435,Returning,Instagram,A,4052,0,150,0,0.0
+436,Returning,Instagram,A,3477,0,61,1,110.1
+437,New,Web Banner,B,4666,0,145,1,123.73
+438,New,Web Banner,A,4200,0,216,0,0.0
+439,New,Instagram,B,2347,0,194,0,0.0
+440,Returning,Web Banner,B,4934,0,179,0,0.0
+441,Returning,Email,A,2604,0,181,0,0.0
+442,Returning,Web Banner,B,2839,0,117,0,0.0
+443,Returning,Instagram,A,2882,0,222,0,0.0
+444,New,Web Banner,B,3121,0,156,0,0.0
+445,New,Email,A,1779,0,217,1,156.3
+446,Returning,Email,B,2455,0,171,0,0.0
+447,Returning,Instagram,A,543,0,183,0,0.0
+448,Returning,Email,A,3446,0,273,1,138.92
+449,Returning,Web Banner,B,3391,0,144,0,0.0
+450,Returning,Instagram,B,2129,0,110,0,0.0
+451,Returning,Instagram,A,3749,0,144,0,0.0
+452,New,Web Banner,B,3225,1,191,0,0.0
+453,Returning,Email,B,1422,0,140,0,0.0
+454,Returning,Email,A,1863,3,242,0,0.0
+455,Returning,Instagram,A,3081,0,214,0,0.0
+456,New,Web Banner,A,2603,0,174,0,0.0
+457,New,Instagram,A,2878,4,188,0,0.0
+458,Returning,Instagram,B,4946,0,187,0,0.0
+459,New,Email,A,1449,3,276,0,0.0
+460,Returning,Email,B,4339,0,250,0,0.0
+461,Returning,Instagram,B,3084,0,188,0,0.0
+462,New,Instagram,A,3402,0,210,0,0.0
+463,Returning,Web Banner,A,4134,0,101,0,0.0
+464,Returning,Instagram,B,3461,0,160,1,141.46
+465,New,Web Banner,B,3404,1,126,0,0.0
+466,Returning,Email,A,2178,0,216,0,0.0
+467,New,Email,B,3190,0,201,0,0.0
+468,Returning,Web Banner,A,2110,0,92,1,82.58
+469,Returning,Email,B,2887,0,199,0,0.0
+470,Returning,Web Banner,B,4774,0,158,0,0.0
+471,New,Web Banner,A,3154,0,133,0,0.0
+472,Returning,Email,B,1424,0,263,1,112.83
+473,New,Email,B,3655,0,202,0,0.0
+474,Returning,Web Banner,B,4955,0,60,0,0.0
+475,New,Instagram,A,1536,0,179,0,0.0
+476,New,Email,B,2930,2,259,0,0.0
+477,Returning,Email,B,1789,0,228,0,0.0
+478,Returning,Email,A,3716,0,277,0,0.0
+479,Returning,Web Banner,B,1187,0,91,0,0.0
+480,Returning,Web Banner,A,2026,3,87,0,0.0
+481,Returning,Web Banner,A,946,2,147,0,0.0
+482,Returning,Instagram,B,3459,0,96,0,0.0
+483,New,Instagram,A,2381,0,211,0,0.0
+484,Returning,Email,B,3758,0,133,0,0.0
+485,New,Instagram,B,905,0,152,1,93.83
+486,Returning,Instagram,A,1198,0,148,1,134.02
+487,New,Instagram,A,4978,2,206,0,0.0
+488,New,Email,A,3264,0,154,0,0.0
+489,New,Email,A,4257,0,185,1,99.49
+490,Returning,Web Banner,A,1412,3,188,0,0.0
+491,Returning,Web Banner,B,2147,0,198,0,0.0
+492,New,Instagram,B,2348,0,202,0,0.0
+493,Returning,Web Banner,A,1788,0,326,0,0.0
+494,New,Instagram,A,1382,0,239,0,0.0
+495,Returning,Email,A,4424,0,280,0,0.0
+496,Returning,Web Banner,B,2468,0,110,0,0.0
+497,New,Email,A,2374,0,300,0,0.0
+498,Returning,Instagram,B,4297,0,199,0,0.0
+499,New,Email,B,3676,0,142,0,0.0
+500,New,Instagram,A,2461,0,180,1,75.39
+501,New,Web Banner,A,4732,4,198,0,0.0
+502,New,Instagram,A,1773,0,191,0,0.0
+503,New,Email,A,2477,4,194,0,0.0
+504,Returning,Web Banner,A,2898,0,124,0,0.0
+505,New,Web Banner,B,4470,0,143,0,0.0
+506,New,Instagram,A,3714,1,157,1,45.38
+507,Returning,Email,A,3437,0,222,0,0.0
+508,Returning,Web Banner,B,3273,0,154,0,0.0
+509,Returning,Instagram,B,4787,0,168,1,114.58
+510,New,Instagram,A,3366,0,186,1,145.49
+511,Returning,Instagram,B,1231,1,187,0,0.0
+512,Returning,Email,A,2111,4,190,0,0.0
+513,Returning,Email,A,1949,0,203,0,0.0
+514,Returning,Web Banner,B,3149,0,181,0,0.0
+515,New,Web Banner,B,1762,0,126,0,0.0
+516,New,Instagram,A,906,0,160,0,0.0
+517,Returning,Email,A,1911,0,180,0,0.0
+518,Returning,Instagram,A,1503,0,192,1,82.79
+519,Returning,Instagram,B,1573,0,131,1,64.27
+520,New,Email,A,4407,0,205,0,0.0
+521,Returning,Email,B,2784,0,199,0,0.0
+522,Returning,Email,B,4075,0,150,1,109.56
+523,Returning,Email,A,3280,0,197,0,0.0
+524,New,Instagram,B,2475,0,153,0,0.0
+525,Returning,Instagram,B,1107,0,189,0,0.0
+526,New,Web Banner,B,3677,0,128,0,0.0
+527,New,Web Banner,B,3001,0,111,0,0.0
+528,Returning,Email,B,2623,0,247,0,0.0
+529,Returning,Instagram,A,3431,0,199,0,0.0
+530,Returning,Email,B,3596,0,138,0,0.0
+531,Returning,Instagram,B,2120,0,139,0,0.0
+532,Returning,Web Banner,A,3566,0,107,1,97.82
+533,New,Instagram,B,930,3,213,0,0.0
+534,New,Instagram,B,2402,0,289,0,0.0
+535,Returning,Email,B,4848,0,248,0,0.0
+536,New,Email,B,1469,4,145,0,0.0
+537,Returning,Web Banner,A,4513,0,188,0,0.0
+538,Returning,Email,A,1687,3,214,1,158.97
+539,New,Email,B,3998,0,130,1,160.82
+540,Returning,Email,B,3906,0,144,0,0.0
+541,Returning,Instagram,B,4248,0,126,0,0.0
+542,New,Email,B,989,0,221,0,0.0
+543,Returning,Instagram,A,787,0,47,0,0.0
+544,Returning,Email,B,744,0,241,0,0.0
+545,Returning,Email,A,4450,0,219,0,0.0
+546,Returning,Email,A,1631,0,167,1,112.69
+547,New,Email,B,1515,0,240,0,0.0
+548,Returning,Email,A,2910,0,207,0,0.0
+549,New,Web Banner,B,1021,0,105,0,0.0
+550,New,Email,B,3979,0,199,0,0.0
+551,Returning,Instagram,A,779,1,197,0,0.0
+552,New,Instagram,A,3276,0,257,1,126.43
+553,New,Web Banner,B,4718,3,181,0,0.0
+554,New,Web Banner,A,3713,0,144,0,0.0
+555,New,Email,A,1109,0,226,0,0.0
+556,New,Web Banner,A,1284,0,198,0,0.0
+557,Returning,Email,B,4361,0,175,1,182.97
+558,Returning,Web Banner,A,4578,0,160,0,0.0
+559,Returning,Email,B,628,3,185,0,0.0
+560,New,Instagram,B,3256,0,223,0,0.0
+561,Returning,Instagram,A,670,0,179,0,0.0
+562,New,Email,B,4425,0,258,0,0.0
+563,New,Email,B,4732,4,165,0,0.0
+564,New,Email,A,4545,3,182,0,0.0
+565,New,Email,A,1743,0,199,0,0.0
+566,Returning,Web Banner,A,4862,0,81,0,0.0
+567,Returning,Web Banner,B,4392,0,150,0,0.0
+568,New,Email,A,4855,2,222,0,0.0
+569,New,Web Banner,B,1420,0,159,1,72.64
+570,New,Email,B,1446,0,117,0,0.0
+571,New,Instagram,A,3658,0,169,0,0.0
+572,New,Instagram,A,3877,1,174,0,0.0
+573,New,Email,A,1412,0,195,0,0.0
+574,Returning,Instagram,B,1419,0,125,0,0.0
+575,Returning,Instagram,A,3075,0,168,1,62.69
+576,Returning,Web Banner,A,4557,0,113,0,0.0
+577,Returning,Instagram,B,756,0,97,0,0.0
+578,New,Web Banner,B,4235,0,104,0,0.0
+579,New,Instagram,A,1361,2,189,1,161.41
+580,New,Web Banner,A,4456,0,139,0,0.0
+581,New,Email,A,1390,4,211,1,115.06
+582,Returning,Email,A,3756,0,148,1,170.23
+583,New,Email,A,4774,0,255,0,0.0
+584,Returning,Instagram,A,1853,1,243,0,0.0
+585,Returning,Email,A,2895,0,234,0,0.0
+586,New,Instagram,B,2214,0,142,0,0.0
+587,New,Email,A,1516,0,202,1,139.41
+588,Returning,Web Banner,B,1951,0,133,0,0.0
+589,New,Web Banner,B,4729,0,76,0,0.0
+590,Returning,Web Banner,B,3205,3,135,0,0.0
+591,Returning,Email,B,3279,0,168,0,0.0
+592,New,Email,B,4003,0,275,0,0.0
+593,New,Instagram,A,3360,0,143,0,0.0
+594,Returning,Web Banner,A,4286,0,172,0,0.0
+595,Returning,Email,B,3434,2,186,0,0.0
+596,Returning,Email,A,2479,0,289,0,0.0
+597,Returning,Web Banner,A,1691,0,157,0,0.0
+598,Returning,Email,A,4579,0,193,0,0.0
+599,Returning,Web Banner,B,4060,0,52,0,0.0
+600,New,Email,B,1681,0,294,0,0.0
