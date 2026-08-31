@@ -1,4 +1,3 @@
-```markdown
 # EduNova Campaign Analytics
 
 **Independent Educational Rebuild** — Synthetic Dataset
