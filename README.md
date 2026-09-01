@@ -160,6 +160,19 @@ Open `data/EduCampaign_Analytics_Excel.xlsx` and explore:
 
 ---
 
+## 📊 Visualizations
+
+### Python Visualizations
+![Campaign × Channel Revenue](visuals/01_campaign_channel_revenue.png)
+![Segment × Campaign Revenue](visuals/02_segment_campaign_revenue.png)
+![Channel Revenue Share](visuals/03_channel_revenue_share.png)
+
+### Excel Visualizations
+![Warm Non-Buyer Analysis](visuals/04_warm_nonbuyer_email.png)
+![Excel Summary Dashboard](visuals/05_excel_summary_dashboard.png)
+
+---
+
 ## 📋 Portfolio Disclosure
 
 - **Project status:** Independent Educational Rebuild
