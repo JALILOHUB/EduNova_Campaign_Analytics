@@ -56,7 +56,7 @@ Both approaches cross-validate each other to ensure data integrity.
 
 ---
 
-## 📚 Data Dictionary
+##  Data Dictionary
 
 | Column | Type | Description |
 |--------|------|-------------|
@@ -93,7 +93,7 @@ Both approaches cross-validate each other to ensure data integrity.
 
 ---
 
-## 🛠️ Tech Stack
+## ️ Tech Stack
 
 | Tool | Purpose |
 |------|---------|
@@ -117,7 +117,7 @@ EduNova_Campaign_Analytics/
 │   └── EduCampaign_Analytics_Excel.xlsx          # Excel workbook with pivots & summary
 │
 ├── notebooks/
-│   └── EduNova_Independent_Rebuild_Clean_CORRECTED.ipynb   # Python analysis
+│   └── EduNova_Independent_Rebuild_Clean.ipynb   # Python analysis
 │
 ├── visuals/
 │   ├── 01_campaign_channel_revenue.png           # Campaign × Channel revenue
@@ -126,14 +126,7 @@ EduNova_Campaign_Analytics/
 │   ├── 04_warm_nonbuyer_email.png                # Warm non-buyer analysis (Email)
 │   └── 05_excel_summary_dashboard.png            # Excel dashboard screenshot
 │
-├── visuals/
-│   ├── 01_campaign_channel_revenue.png        # Campaign × Channel revenue
-│   ├── 02_segment_campaign_revenue.png        # Segment × Campaign revenue
-│   ├── 03_channel_revenue_share.png           # Channel revenue distribution (pie chart)
-│   ├── 04_warm_nonbuyer_email.png             # Warm non-buyer analysis
-│   ── 05_excel_summary_dashboard.png         # Excel executive summary
-│
-├── README.md                                     # This file
+── README.md                                     # This file
 ├── requirements.txt                              # Python dependencies
 ├── LICENSE                                       # MIT License
 └── .gitignore                                    # Git ignore rules
@@ -141,12 +134,12 @@ EduNova_Campaign_Analytics/
 
 ---
 
-## 🚀 Quick Start
+##  Quick Start
 
 ### Python Analysis
 ```bash
 pip install -r requirements.txt
-jupyter notebook notebooks/EduNova_Independent_Rebuild_Clean_CORRECTED.ipynb
+jupyter notebook notebooks/EduNova_Independent_Rebuild_Clean.ipynb
 ```
 
 ### Excel Analysis
