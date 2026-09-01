@@ -119,6 +119,11 @@ EduNova_Campaign_Analytics/
 ├── notebooks/
 │   └── EduNova_Independent_Rebuild_Clean.ipynb   # Python analysis
 │
+├── reports/
+│   ├── EduCampaign_Independent_Rebuild_Brief.docx      # Initial project brief/requirements
+│   ├── EduNova_Data_Analysis_Results_Report_Final.pptx # Final presentation report
+│   └── Executive_Summary.docx                          # Concise executive summary for stakeholders
+│
 ├── visuals/
 │   ├── 01_campaign_channel_revenue.png           # Campaign × Channel revenue
 │   ├── 02_segment_campaign_revenue.png           # Segment × Campaign revenue
@@ -126,7 +131,7 @@ EduNova_Campaign_Analytics/
 │   ├── 04_warm_nonbuyer_email.png                # Warm non-buyer analysis (Email)
 │   └── 05_excel_summary_dashboard.png            # Excel dashboard screenshot
 │
-── README.md                                     # This file
+├── README.md                                     # This file
 ├── requirements.txt                              # Python dependencies
 ├── LICENSE                                       # MIT License
 └── .gitignore                                    # Git ignore rules
